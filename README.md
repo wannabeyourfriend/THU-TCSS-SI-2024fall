@@ -1,19 +1,55 @@
-# THU-TCSS-SI-2024fall
+# Statistical Inference - Fall 2024
 
-统计与数据科学系开设的统计推断，主要内容是经典的统计理论，书面作业包含上机lab。
+This course is offered by the Department of Statistics and Data Science, covering classical statistical theory. The coursework includes written assignments and computer labs.
 
-参考答案使用R语言实现，这里给出python调用panda库的实现。
+## Overview
 
-### 清华大学学生纪律处分管理规定实施细则
+This repository contains Python implementations of the lab assignments, originally provided with R reference solutions. The solutions here use Python with the pandas library and other relevant data science tools.
 
-#### 第六章　学术不端、违反学习纪律的行为与处分
+## Contents
 
-第二十一条 有下列违反课程学习纪律情形之一的，给予警告以上、留校察看以下处分：
+- **Lab1.ipynb** - Lab 1 assignments and solutions
+- **Lab2.ipynb** - Lab 2 assignments and solutions
+- **Lab3.ipynb** - Lab 3 assignments and solutions
 
-（一）课程作业抄袭严重的；
+## Requirements
 
-（二）实验报告抄袭严重或者篡改实验数据的；
+```bash
+pip install pandas numpy scipy matplotlib seaborn
+```
 
-（三）期中、期末课程论文抄袭严重的；
+Or use the environment.yml requirements file if available.
 
-（四）在课程学习过程中严重弄虚作假的其他情形。
+## Usage
+
+Each lab is provided as a Jupyter Notebook that can be run interactively:
+
+```bash
+jupyter notebook Lab1.ipynb
+```
+
+## Academic Integrity
+
+### Tsinghua University Student Discipline Management Regulations
+
+#### Chapter VI: Academic Misconduct and Violation of Study Discipline
+
+Article 21 Students who commit any of the following violations of course study discipline shall be given a punishment of warning or above, and probation or below:
+
+(1) Serious plagiarism in course assignments;
+
+(2) Serious plagiarism in laboratory reports or falsification of experimental data;
+
+(3) Serious plagiarism in mid-term or final course papers;
+
+(4) Other serious fraud in the course of learning.
+
+Please adhere to academic integrity standards when using these materials.
+
+## License
+
+This repository is for educational purposes. Please refer to the course syllabus and instructor guidelines regarding appropriate use of materials.
+
+## Contact
+
+For questions about the course or assignments, please contact the course instructor or teaching assistant.
